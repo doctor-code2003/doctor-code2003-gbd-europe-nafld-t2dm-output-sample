@@ -304,9 +304,3 @@ Overall, the findings support a public-health interpretation in which Europe fac
 This repository contains selected figure outputs and Markdown-formatted summaries for professional portfolio demonstration. It does not contain raw datasets, patient-level data, restricted files, confidential materials, unpublished manuscripts, or internal working files.
 
 ---
-
-## Suggested Repository Description
-
-```text
-GBD 2023 Europe NAFLD/T2DM output sample with burden dominance, Joinpoint trends, SDI analysis, age-specific burden, risk attribution, and regional forecasts.
-```
